@@ -1,6 +1,8 @@
 from fastapi import FastAPI
 from app.routes import router as notes_router
 
+import utils.transport
+import utils.session
 app = FastAPI()
 app = FastAPI(title="A Simple Note Taking API")
 
